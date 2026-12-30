@@ -28,7 +28,7 @@ export ANDROID_HOME=<Android SDK，含 platform 36 / build-tools 36.0.0 / NDK 27
 
 ## 下载安装
 
-直接下载已正式签名的 [`release/VoiceNote-v2.2.apk`](release/VoiceNote-v2.2.apk)（92 MB，arm64-v8a，Android 7.0+），或用上方命令自行构建。
+直接下载已正式签名的 [`release/VoiceNote-v2.3.apk`](release/VoiceNote-v2.3.apk)（92 MB，arm64-v8a，Android 7.0+），或用上方命令自行构建。
 
 > 安装包内含 5 个离线模型（约 82 MB），首次启动会解压到应用私有目录，请预留约 200 MB 存储空间。
 

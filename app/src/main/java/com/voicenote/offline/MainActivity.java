@@ -148,6 +148,8 @@ public class MainActivity extends Activity {
         int dark = getResources().getColor(R.color.tinyasr_text);
         zhButton.setBackgroundResource(zh ? R.drawable.bg_chip_selected : R.drawable.bg_chip_unselected);
         enButton.setBackgroundResource(zh ? R.drawable.bg_chip_unselected : R.drawable.bg_chip_selected);
+        zhButton.setBackgroundTintList(null);
+        enButton.setBackgroundTintList(null);
         zhButton.setTextColor(zh ? white : dark);
         enButton.setTextColor(zh ? dark : white);
         zhButton.setEnabled(!recording && !importing);
