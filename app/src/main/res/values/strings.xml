@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">声笺 VoiceNote</string>
+    <string name="import_label">导入音频识别（中/英自动识别）</string>
+</resources>

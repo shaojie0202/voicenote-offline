@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.VoiceNote" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/tinyasr_accent</item>
+        <item name="android:colorPrimaryDark">@color/tinyasr_accent_dark</item>
+        <item name="android:colorAccent">@color/tinyasr_accent</item>
+        <item name="android:windowBackground">@color/tinyasr_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/tinyasr_accent_dark</item>
+        <item name="android:navigationBarColor">@color/tinyasr_bg</item>
+    </style>
+</resources>
